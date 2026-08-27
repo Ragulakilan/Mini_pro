@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f1ea;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.search {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search input {
+    width: 300px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    padding: 11px 16px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    background-color: #182337;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c79a4b;
+    color: #ffffff;
+    opacity: 0.8;
+}
+
+.category-buttons {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.sort-buttons {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sort-buttons p {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#totalProducts {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.apicard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #111111;
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    background: #F7F5F0;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.price {
+    color: #d4af37;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.add-cart {
+    width: 100%;
+    margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+
+    .apicard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .apicard {
+        grid-template-columns: 1fr;
+    }
+
+    .search input {
+        width: 200px;
+    }
+
+}

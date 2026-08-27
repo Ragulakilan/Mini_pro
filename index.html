@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fake Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1> FAKE STORE</h1>
+
+    <div class="search">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Product"
+        >
+
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="category-buttons">
+
+        <button id="allBtn">All</button>
+
+        <button id="menBtn">Men</button>
+
+        <button id="womenBtn">Women</button>
+
+        <button id="jeweleryBtn">Jewellery</button>
+
+        <button id="electronicsBtn">Electronics</button>
+
+    </div>
+
+    <div class="sort-buttons">
+
+        <p>Sort:</p>
+
+        <button id="lowHighBtn">
+            Low → High
+        </button>
+
+        <button id="highLowBtn">
+            High → Low
+        </button>
+
+    </div>
+
+    <h2 id="totalProducts">
+        Total Products: 0
+    </h2>
+
+    <div class="apicard" id="apicard"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
